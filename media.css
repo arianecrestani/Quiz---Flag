@@ -1,0 +1,78 @@
+@media (max-width: 900px) {
+  .container {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    width: min(620px, calc(100% - 1rem));
+    padding: 0.5rem 0 1rem;
+  }
+
+  .score-table {
+    order: -1;
+    gap: 0.75rem;
+  }
+
+  .second-section,
+  #third-section {
+    min-height: auto;
+    padding: 1rem;
+  }
+
+  #countTime,
+  #third-section h2 {
+    font-size: 2rem;
+  }
+
+  .intro-screen {
+    width: min(620px, calc(100% - 1rem));
+  }
+}
+
+@media (max-width: 560px) {
+  body {
+    background: #0f172a;
+  }
+
+  #video {
+    display: none;
+  }
+
+  .container {
+    width: 100%;
+    padding: 0;
+  }
+
+  .intro-screen {
+    width: 100%;
+    padding: 0;
+  }
+
+  .intro-card {
+    min-height: 100vh;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .score-rules {
+    width: min(18rem, 100%);
+  }
+
+  .first-section,
+  .second-section,
+  #third-section {
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  #flag-container,
+  #countryOptions {
+    padding: 1rem;
+  }
+
+  #flag {
+    height: 220px;
+  }
+
+  .btn-option {
+    min-height: 3rem;
+  }
+}

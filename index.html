@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Rajdhani:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="media.css" />
+    <title>Flag Quiz</title>
+  </head>
+  <body>
+    <video src="bg-video.mp4" playsinline autoplay muted loop id="video"></video>
+
+    <section class="intro-screen" id="intro-screen">
+      <div class="intro-card">
+        <p class="intro-kicker">Flag Quiz</p>
+        <h1>Guess the country</h1>
+        <p class="intro-copy">
+          Play 6 rounds. Match each flag with the correct country. Each correct
+          answer scores by speed:
+        </p>
+        <div class="score-rules">
+          <h2>Score Rules</h2>
+          <ul>
+            <li><span>1s</span><span>5 pts</span></li>
+            <li><span>2s</span><span>4 pts</span></li>
+            <li><span>3s</span><span>3 pts</span></li>
+            <li><span>4s</span><span>2 pts</span></li>
+            <li><span>5s+</span><span>1 pt</span></li>
+          </ul>
+        </div>
+        <button id="start-btn" type="button">Start Game</button>
+      </div>
+    </section>
+
+    <div class="container hidden" id="game-container">
+      <section class="first-section">
+        <div class="card">
+          <figure id="flag-container">
+            <img class="" id="flag" alt="" />
+          </figure>
+        </div>
+        <div id="countryOptions"></div>
+      </section>
+      <div class="score-table">
+        <section class="second-section">
+          <button id="restart-score-btn" type="button">Restart</button>
+          <div id="points"></div>
+          <div id="timer" class="timer-display">Time 00s</div>
+          <div id="countTime">Round</div>
+        </section>
+        <section id="third-section"></section>
+      </div>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
