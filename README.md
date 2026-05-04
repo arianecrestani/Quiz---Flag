@@ -1,38 +1,43 @@
 ## Flag Quiz
+Flag Quiz is a browser-based game where players test their knowledge of countries by matching each flag with the correct country name.
 
-This is a final project from Botcamp Code Academy Berlin.
+The game has 6 rounds. In each round, one flag is shown with 5 answer options. The player must choose the correct country as fast as possible to earn more points.
 
+## How It Works
+The player starts the game from an intro screen with the score rules.
+Each round shows one random flag and 5 possible country answers.
+Only one answer is correct.
+The faster the player answers correctly, the more points they earn.
+After each answer, the game shows visual feedback.
+At the end of 6 rounds, the final score is displayed.
+The highest record is saved in the browser using local storage.
 
-### Built with
-- Api (Rest Country Api)
-- Vanilla Javascript
-- flexbox
-- media queria for different sizes
-- Local storage to save the highest record
-
-### About the quiz
-
-Users should be able to:
-
-- Playing a quiz with the theme Countries.
-- There are 5 countries' options for which one answer is correct.
-- Target the Flag with a match of the correct answer, correct country.
-- See the points for each time
-- The points are getting for the correct answer and as faster as you can! 
-- if is clicked in 1 second earn 5 points.
-- if is clicked in 2 seconds earn 4 points
-- if is clicked in 3 seconds earn 3 points
-- if is clicked in 4 seconds earn 2 points
-- if is clicked in 5 seconds earn 1 point. 
-- if is more then 5 seconds earn 1 point
-
-- See the highest record even if the page was reloaded
+## Score Rules
+1 second: 5 points
+2 seconds: 4 points
+3 seconds: 3 points
+4 seconds: 2 points
+5 seconds or more: 1 point
+##Features
+Responsive gamer-style UI
+Start screen with clear instructions
+Random country flags from the REST Countries API
+5 answer options per round
+Visible timer during each round
+Points feedback after each correct answer
+Wrong answer visual feedback
+Final score screen
+Highest record saved after page reload
+New record celebration with confetti
+Restart button to return to the start screen
 
 
 ### link here
 
-https://flag-country-api.netlify.app/
+https://flag-quiz-ari.netlify.app/ 
 
-### Screenshot
 
- ![](./screenshot.jpg)
+
+ update in 2026
+
+ 
